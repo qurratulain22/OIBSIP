@@ -1,1 +1,131 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101114">
+  <title>Tempora | Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background effects -->
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-icon">°</span>
+      TEMPORA
+    </a>
+    <span class="header-label">TEMPERATURE CONVERTER</span>
+  </header>
+
+  <main class="main-container">
+
+    <div class="intro">
+      <h1>Temperature,<br><span>reimagined.</span></h1>
+      
+    </div>
+
+    <section class="converter-card">
+
+      <div class="form-panel">
+
+        <div class="section-heading">
+          <span class="step-number">01</span>
+          <span>ENTER TEMPERATURE</span>
+        </div>
+
+        <form id="converter-form" novalidate>
+
+          <label for="temp-input">Temperature value</label>
+
+          <div class="input-group">
+            <input
+              type="text"
+              id="temp-input"
+              placeholder="25.00"
+              autocomplete="off"
+              inputmode="decimal"
+            >
+
+            <select id="unit-select" aria-label="Input unit">
+              <option value="C">°C</option>
+              <option value="F">°F</option>
+              <option value="K">K</option>
+            </select>
+          </div>
+
+          <p id="error-message" class="error hidden" role="alert"></p>
+
+          <button type="submit" class="convert-btn">
+            <span>Convert temperature</span>
+            <span class="arrow">↗</span>
+          </button>
+
+        </form>
+
+        <div class="form-footer">
+          <span class="status-dot"></span>
+          <span>READY TO CONVERT</span>
+        </div>
+
+      </div>
+
+      <div class="result-panel" aria-live="polite">
+
+        <div class="section-heading">
+          <span class="step-number">02</span>
+          <span>CONVERSION RESULTS</span>
+        </div>
+
+        <div class="results">
+
+          <div class="result-card">
+            <div class="result-info">
+              <span class="result-unit">CELSIUS</span>
+              <span class="result-symbol">°C</span>
+            </div>
+            <span class="result-value" id="result-c">--</span>
+          </div>
+
+          <div class="result-card">
+            <div class="result-info">
+              <span class="result-unit">FAHRENHEIT</span>
+              <span class="result-symbol">°F</span>
+            </div>
+            <span class="result-value" id="result-f">--</span>
+          </div>
+
+          <div class="result-card">
+            <div class="result-info">
+              <span class="result-unit">KELVIN</span>
+              <span class="result-symbol">K</span>
+            </div>
+            <span class="result-value" id="result-k">--</span>
+          </div>
+
+        </div>
+
+        <p class="result-hint" id="result-hint">
+          Your converted values will appear here.
+        </p>
+
+      </div>
+
+    </section>
+
+    
+
+  </main>
+
+  
+
+  <script src="script.js"></script>
+
+</body>
+</html>
